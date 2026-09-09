@@ -1,0 +1,13 @@
+class helloUsingObject {
+   helloUsingObject() {
+   }
+
+   void display() {
+      System.out.println("Hello World");
+   }
+
+   public static void main(String[] var0) {
+      helloUsingObject var1 = new helloUsingObject();
+      var1.display();
+   }
+}
